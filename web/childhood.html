@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>星光与平底锅 - 灰太狼的快乐城堡</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0D1B2A url('../image/bg_nostalgia.jpg') center/cover fixed;
+            font-family: "Microsoft YaHei", "STHeiti", sans-serif;
+            color: #E0E1DD;
+            line-height: 1.7;
+        }
+        #tv-frame {
+            max-width: 900px;
+            margin: 30px auto;
+            background: #2B2D42;
+            border: 25px solid #D9D9D9;
+            border-radius: 20px;
+            box-shadow: 
+                0 0 0 5px #B0B0B0,
+                0 0 30px rgba(0,0,0,0.8);
+            position: relative;
+            overflow: hidden;
+        }
+        #tv-frame::before {
+            content: '📺';
+            position: absolute;
+            top: -25px;
+            left: 20px;
+            font-size: 24px;
+        }
+        #tv-screen {
+            padding: 30px;
+            background: #1B263B;
+            min-height: 70vh;
+        }
+
+        #header {
+            text-align: center;
+            padding: 15px 0;
+        }
+        #header img {
+            width: 180px;
+            filter: drop-shadow(0 3px 5px rgba(0,0,0,0.5));
+        }
+        nav {
+            margin-top: 15px;
+        }
+        nav a {
+            display: inline-block;
+            margin: 0 5px;
+            padding: 6px 12px;
+            background: #FF6B35;
+            color: white;
+            text-decoration: none;
+            border-radius: 18px;
+            font-weight: bold;
+            font-size: 13px;
+            transition: all 0.2s;
+        }
+        nav a:hover {
+            background: #FF9E44;
+            transform: translateY(-1px);
+        }
+
+        h1 {
+            color: #FFD166;
+            text-align: center;
+            margin: 25px 0 15px;
+            font-size: 2.0em;
+        }
+
+        .desk-conclusion {
+            background: #F1FAEE;
+            color: #1D3557;
+            padding: 35px;
+            border-radius: 15px;
+            margin: 40px auto;
+            max-width: 780px;
+            position: relative;
+            border: 2px solid #A8DADC;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        .desk-conclusion::before {
+            content: '✏️';
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            font-size: 24px;
+        }
+        .desk-conclusion h2 {
+            color: #E63946;
+            margin-top: 0;
+            text-align: center;
+            font-size: 1.8em;
+        }
+        .desk-conclusion p {
+            margin: 12px 0;
+        }
+        .desk-conclusion strong {
+            color: #1D3557;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #8D99AE;
+            font-size: 0.95em;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="tv-frame">
+        <div id="tv-screen">
+            <div id="header">
+                <img src="../image/logo.png" alt="logo" width="180">
+                <nav>
+                    <a href="../index.html">🏠 首页</a>
+                    <a href="about.html">👨 帅气逼人的我</a>
+                    <a href="family.html">🔧 温暖和谐的家</a>
+                    <a href="friends.html">🍳 亦敌亦友的小羊们</a>
+                    <a href="childhood.html">🖼️ 我们的二十年</a>
+                </nav>
+            </div>
+
+            <h1>✨ 致我们共同的青青草原</h1>
+
+            <!-- ✅ 仅保留结语部分 -->
+            <div class="desk-conclusion">
+                <h2>星光与平底锅</h2>
+                <p>喜羊羊与灰太狼，从来不只是动画角色。</p>
+                <p>他们是——</p>
+                <p>🔹 <strong>放学路上的期待</strong><br>
+                🔹 <strong>课桌下的小声讨论</strong><br>
+                🔹 <strong>成长阵痛时的微笑解药</strong><br>
+                🔹 <strong>成年后仍敢说“我一定会回来的”底气</strong></p>
+                <p>感谢这片草原，让我们在现实的平底锅下，依然保有星光。</p>
+                <p style="text-align: right; margin-top: 20px; font-style: italic;">
+                    —— 写给所有曾相信童话的大人<br>
+                    2025年 · 献给18岁自己
+                </p>
+            </div>
+
+            <footer>
+        		<p>&copy; 2025下 新生实践 灰太狼 | 设计者：Zizhe Fu</p>
+    		</footer>
+        </div>
+    </div>
+</body>
+</html>

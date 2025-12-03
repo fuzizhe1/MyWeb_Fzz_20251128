@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>羊村人物志 - 灰太狼的快乐城堡</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('../image/bg_sheep.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: "Microsoft YaHei", "Comic Sans MS", cursive;
+            color: #2C3E50;
+            line-height: 1.6;
+        }
+        #header {
+            text-align: center;
+            padding: 20px 0;
+            background: rgba(255,255,255,0.85);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        #header img {
+            margin-bottom: 10px;
+        }
+        nav a {
+            display: inline-block;
+            margin: 0 6px;
+            padding: 8px 14px;
+            background: #4CAF50; /* 羊村主题绿 */
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 15px;
+        }
+        #main-content {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background: rgba(255,255,255,0.92);
+            border-radius: 15px;
+            box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+        }
+        h1 {
+            color: #2E7D32;
+            text-align: center;
+            margin-top: 0;
+            font-size: 2.4em;
+        }
+        .intro {
+            text-align: center;
+            font-size: 1.1em;
+            color: #555;
+            margin-bottom: 30px;
+            background: #E8F5E9;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        .character {
+            display: flex;
+            margin-bottom: 40px;
+            align-items: flex-start;
+        }
+        .character.reverse {
+            flex-direction: row-reverse;
+        }
+        .char-img {
+            flex: 0 0 150px;
+            margin: 0 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border: 3px solid #81C784;
+        }
+        .char-info {
+            flex: 1;
+        }
+        .char-info h2 {
+            color: #1B5E20;
+            margin-top: 0;
+            border-bottom: 2px dashed #A5D6A7;
+            padding-bottom: 8px;
+        }
+        .tag {
+            display: inline-block;
+            background: #C8E6C9;
+            color: #2E7D32;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 0.9em;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(38, 166, 91, 0.8);
+            color: white;
+            margin-top: 40px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div id="header">
+        <img src="../image/logo.png" alt="logo" width="200">
+        <nav>
+            <a href="../index.html">🏠 首页</a>
+            <a href="web/about.html">👨 帅气逼人的我</a>
+            <a href="web/family.html">🔧 温暖和谐的家</a>
+            <a href="web/friends.html">🍳 亦敌亦友的小羊们</a>
+            <a href="web/childhood.html">🖼️ 我们的二十年</a>
+        </nav>
+    </div>
+
+    <div id="main-content">
+        <h1>🐑 羊村人物志：青青草原的守护者</h1>
+        
+        <div class="intro">
+            <p>在青青草原，羊村不仅是家园，更是科学、智慧与友爱的象征！<br>
+            这里没有“弱者”，只有用知识、勇气和团结守护和平的英雄们。<br>
+            —— 致敬每一位闪闪发光的羊村居民</p>
+        </div>
+
+        <div class="character">
+            <img src="../image/xiyangyang.jpg" alt="喜羊羊" class="char-img" width="150">
+            <div class="char-info">
+                <h2>🌟 喜羊羊</h2>
+                <span class="tag">羊村智多星</span>
+                <span class="tag">发明小能手</span>
+                <span class="tag">团队核心</span>
+                <p>羊村最聪明的小羊，IQ高达252！擅长科学实验、机械设计与逻辑推理。无论是修复天气控制仪，还是破解灰太狼的新发明，他总能冷静分析、一击制胜。</p>
+                <p><strong>经典语录：</strong>“办法总比困难多！”</p>
+            </div>
+        </div>
+
+        <div class="character reverse">
+            <img src="../image/meiyangyang.jpg" alt="美羊羊" class="char-img" width="150">
+            <div class="char-info">
+                <h2>🎀 美羊羊</h2>
+                <span class="tag">时尚设计师</span>
+                <span class="tag">医疗小助手</span>
+                <span class="tag">心灵导师</span>
+                <p>温柔善良，心灵手巧。她设计的服装是羊村潮流标杆；自制的草药膏能治愈伤口；更重要的是，她总用共情化解矛盾——曾多次帮助灰太狼父子理解“爱”与“和平”。</p>
+                <p><strong>经典语录：</strong>“真正的美，来自内心的善良。”</p>
+            </div>
+        </div>
+
+        <div class="character">
+            <img src="../image/lanyangyang.png" alt="懒羊羊" class="char-img" width="150">
+            <div class="char-info">
+                <h2>🥯 懒羊羊</h2>
+                <span class="tag">美食家</span>
+                <span class="tag">潜力股</span>
+                <span class="tag">成长典范</span>
+                <p>表面贪吃爱睡，实则重情重义！在危机时刻，他总能爆发出惊人勇气——为救朋友冲进火场、为保护小动物直面危险。他的成长告诉我们：**每个人都有自己的闪光时刻**。</p>
+                <p><strong>经典语录：</strong>“我不是懒，我是在积蓄能量！”</p>
+            </div>
+        </div>
+
+        <div class="character reverse">
+            <img src="../image/feiyangyang.jpg" alt="沸羊羊" class="char-img" width="150">
+            <div class="char-info">
+                <h2>🔥 沸羊羊</h2>
+                <span class="tag">运动健将</span>
+                <span class="tag">热血担当</span>
+                <span class="tag">守护者</span>
+                <p>力量与正义的化身！每天坚持训练，是羊村最可靠的“防护盾”。他相信“用拳头保护朋友”，但更学会了“用智慧解决问题”——从冲动少年成长为值得信赖的领袖。</p>
+                <p><strong>经典语录：</strong>“只要大家平安，我受点伤算什么！”</p>
+            </div>
+        </div>
+		
+		<div class="character">
+            <img src="../image/nuanyangyang.png" alt="暖羊羊" class="char-img" width="150">
+            <div class="char-info">
+                <h2>💖 暖羊羊</h2>
+                <span class="tag">爱心大使</span>
+                <span class="tag">团队粘合剂</span>
+                <span class="tag">治愈系担当</span>
+                <p>羊村最温暖的存在！她总在大家疲惫时送上热汤，在争吵后主动调解，在灰太狼受伤时悄悄送去草药。她相信：“**善意就像阳光，照到哪里，哪里就开花。**”</p>
+                <p>—— 正是这份温柔，让羊村成为真正的“家”。</p>
+                <p><strong>经典语录：</strong>“让我来帮你吧！”</p>
+            </div>
+        </div>
+	
+        <div class="character reverse">
+            <img src="../image/manyangyang.jpg" alt="慢羊羊" class="char-img" width="150">
+            <div class="char-info">
+                <h2>🔬 慢羊羊</h2>
+                <span class="tag">羊村领袖</span>
+                <span class="tag">科学家</span>
+                <span class="tag">教育家</span>
+                <p>羊村的精神支柱！用科技建设家园（天气控制器、防御系统），用知识教育下一代，用宽容对待“对手”——他始终主张：“理解与沟通，比对抗更重要。”</p>
+                <p><strong>经典语录：</strong>“教育，是改变世界最温柔的力量。”</p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px; padding: 20px; background: #F1F8E9; border-radius: 10px;">
+            <h3>✨ 羊村精神</h3>
+            <p><strong>智慧 · 勇气 · 团结 · 包容 · 仁爱</strong></p>
+            <p>—— 在这里，没有永恒的敌人，只有等待被理解的朋友。</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025下 新生实践 灰太狼 | 设计者：Zizhe Fu</p>
+    </footer>
+</body>
+</html>
